@@ -1,8 +1,28 @@
 {
   "source": "一言App",
   "uid": "5581983697",
-  "updated_at": "2026-12-29T11:27:55Z",
+  "updated_at": "2026-12-29T20:16:02Z",
   "quotes": [
+    {
+      "id": "Ryf83oTC5",
+      "text": "时间是我们的生命，却是一些看不见的生长和死亡，看不见的敞开与关闭，看不见的擦肩而过和蓦然回首。",
+      "from_who": "韩少功",
+      "from": "《山南水北》",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T00:00:15+08:00",
+      "source_account": "一言App",
+      "source_url": "https://weibo.com/5581983697/Ryf83oTC5"
+    },
+    {
+      "id": "RydKV0ooz",
+      "text": "现在我知道：我的爱在等待你。如果你不想要它，它会毁了我。",
+      "from_who": "马丁·瓦尔泽",
+      "from": "《恋爱中的男人》",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T20:30:30+08:00",
+      "source_account": "一言App",
+      "source_url": "https://weibo.com/5581983697/RydKV0ooz"
+    },
     {
       "id": "RybZipEQW",
       "text": "愿一年的辛勤此刻化做安稳的内心和对自己的肯定，与所爱之人相聚相伴，过一个知足无忧的好年。",

@@ -1,8 +1,48 @@
 {
   "source": "一言App",
   "uid": "5581983697",
-  "updated_at": "2026-12-31T20:02:55Z",
+  "updated_at": "2027-01-01T11:37:28Z",
   "quotes": [
+    {
+      "id": "RyEgLsOnW",
+      "text": "生命最细微的水滴里\n蕴藏着一个犹疑不决的春天。",
+      "from_who": "聂鲁达",
+      "from": "《死亡》",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T16:00:23+08:00",
+      "source_account": "一言App",
+      "source_url": "https://weibo.com/5581983697/RyEgLsOnW"
+    },
+    {
+      "id": "RyDufmk70",
+      "text": "去寻找奇迹。\n去寻找那些尚未被生活磨损的事物。\n在一个吻里，在夜色里，\n在年轻的膝弯和微微发亮的身体里。",
+      "from_who": "安德拉德",
+      "from": "《幽暗的领域》",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T14:00:51+08:00",
+      "source_account": "一言App",
+      "source_url": "https://weibo.com/5581983697/RyDufmk70"
+    },
+    {
+      "id": "RyCTpwY62",
+      "text": "要想复活，就需要一种恩惠，忘我或者找到家园。有时候清晨，拐过一条街，一滴清凉的露珠落入心田，然后蒸发了。但是清爽之感犹在，而心灵一直要求的，正是这种感觉。我必须重新整装出发。",
+      "from_who": "阿尔贝·加缪",
+      "from": "《重返蒂巴萨》",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T12:30:06+08:00",
+      "source_account": "一言App",
+      "source_url": "https://weibo.com/5581983697/RyCTpwY62"
+    },
+    {
+      "id": "RyBk7myTA",
+      "text": "世界就在这里。每一天，置身于崭新的光明、崭新的开始。",
+      "from_who": "阿尔贝·加缪",
+      "from": "《重返蒂巴萨》",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T08:30:24+08:00",
+      "source_account": "一言App",
+      "source_url": "https://weibo.com/5581983697/RyBk7myTA"
+    },
     {
       "id": "RyxZichII",
       "text": "群星的运行与回返，忽然与我内在的生命结成了一种早已注定的、亲密的盟约。",

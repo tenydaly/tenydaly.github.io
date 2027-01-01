@@ -1,8 +1,28 @@
 {
   "source": "一言App",
   "uid": "5581983697",
-  "updated_at": "2027-01-01T11:37:28Z",
+  "updated_at": "2027-01-01T20:13:03Z",
   "quotes": [
+    {
+      "id": "RyHpGekGn",
+      "text": "生活本来的面目一定不是美的，山水与深渊并峙，晴雨与雷电交叠，在无尽的秘密中更充满了对人性幽微的况味。更残忍的是硬要与时间抵抗，青春永远以卵击石。",
+      "from_who": "张怡微",
+      "from": "《新腔》",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T00:00:35+08:00",
+      "source_account": "一言App",
+      "source_url": "https://weibo.com/5581983697/RyHpGekGn"
+    },
+    {
+      "id": "RyG2l8qHf",
+      "text": "关于自己的过去和自己所失去的，他感觉已不再受它们所束缚。他只想要内心的紧束和密闭，只想要面对世界时的清醒和耐心热忱。他只想把自己的人生握在手中。",
+      "from_who": "阿尔贝·加缪",
+      "from": "《快乐的死》",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T20:30:20+08:00",
+      "source_account": "一言App",
+      "source_url": "https://weibo.com/5581983697/RyG2l8qHf"
+    },
     {
       "id": "RyEgLsOnW",
       "text": "生命最细微的水滴里\n蕴藏着一个犹疑不决的春天。",
